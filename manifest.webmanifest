@@ -1,0 +1,17 @@
+{
+  "name": "FitPlan AI — Calorie Counter & Workout Planner",
+  "short_name": "FitPlan AI",
+  "description": "Smart offline-first calorie counter, macro tracker, and 7-day workout planner with optional Gemini AI personalization.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F5F7F5",
+  "theme_color": "#0F7B4E",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
